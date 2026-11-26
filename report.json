@@ -1,0 +1,14 @@
+{
+  "auto_cues": {
+    "a": 179.07,
+    "b": 40.58
+  },
+  "bpm_a": 120.2,
+  "duration_a": 224.1,
+  "inference_rc": 0,
+  "output_files": [
+    "Breikthru ft Danny Devinci-Touch_Jameson-Hangin_full.wav",
+    "Breikthru ft Danny Devinci-Touch_Jameson-Hangin_short.wav"
+  ],
+  "weights_exists": true
+}

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07080d"><title>RH DJtransGAN PoC</title><link rel="stylesheet" href="styles.css"></head>
+<body><div class="bg"></div><main>
+<p class="kicker">RH NEURAL DJ · PROOF OF CONCEPT</p>
+<h1>DJtransGAN <em>реальный inference</em></h1>
+<p class="sub">Один и тот же переход: AI-модель против обычного DSP-crossfade. Модель обучена на EDM; тестовые треки из репозитория DJtransGAN.</p>
+<div class="meta"><span>Checkpoint: <b>djtransgan_minmax.pt</b></span><span>Веса: <b>140 MB</b></span><span>Inference: <b>CPU</b></span><span>Cues: <b>179.1 / 40.6</b></span></div>
+<section class="card ai"><div class="tag">AI · DJtransGAN</div><h2>Полный AI-переход</h2><p>Сгенерирован генератором DJtransGAN, а не DSP. Два тестовых трека, автоматические cue points.</p><audio controls preload="metadata" src="audio/ai_auto.m4a"></audio><a href="audio/ai_auto.m4a" download>Скачать M4A</a></section>
+<section class="card ai short"><div class="tag">AI · SHORT</div><h2>AI-фрагмент перехода</h2><p>Только зона перехода модели, без хвоста второго трека.</p><audio controls preload="metadata" src="audio/ai_short.m4a"></audio><a href="audio/ai_short.m4a" download>Скачать M4A</a></section>
+<section class="card dsp"><div class="tag">CONTROL · DSP</div><h2>Обычный crossfade</h2><p>Контроль: те же два трека, 10-секундный equal-power crossfade. Это не AI.</p><audio controls preload="metadata" src="audio/dsp_control.m4a"></audio><a href="audio/dsp_control.m4a" download>Скачать M4A</a></section>
+<h2 class="report-title">Результат</h2><pre class="report">inference_rc: 0
+weights_exists: true
+auto_cues: A 179.07 s / B 40.58 s
+output:
+  AI full: 6:08
+  AI short: 1:00
+  DSP control: 7:17
+</pre>
+<p class="note">PoC не интегрирован в RH Neural DJ Playground. RH—MUSIC и production не изменялись.</p>
+</main></body></html>
